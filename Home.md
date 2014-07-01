@@ -4,4 +4,4 @@
 
 1. Configure : 
 
-1. Run :
+1. Run : https://github.com/djey47/pi-control/wiki/How-to-use%3F
