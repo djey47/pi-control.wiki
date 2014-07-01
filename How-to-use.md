@@ -1,0 +1,11 @@
+**Important : set current directory to app root else it won't be able to read config file**
+
+- To execute tests : use provided script: **./scripts/test.sh**
+
+- To start web-services : use provided script : **./scripts/start.sh**
+
+- To stop it : kill it !
+
+# Shooting services
+
+Simply go to service URL with a web browser / web client as wget.
