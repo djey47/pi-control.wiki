@@ -33,10 +33,10 @@ Returns status of hypervisor (uses ping and ssh)
 ### /control/esxi/on
 Turns on hypervisor (uses wakeonlan)
 
-## /control/esxi/off
+### /control/esxi/off
 Turns off hypervisor (uses ssh to connect, then poweroff)
 
-## /control/esxi/schedule/enable/[on_time]/[off_time]
+### /control/esxi/schedule/enable/[on_time]/[off_time]
 Turns hypervisor on at on_time (00:00 -> 23:59), off at off_time (uses crontab)
 
 ### /control/esxi/schedule/disable
@@ -65,6 +65,8 @@ Returns list of hard disks plugged to hypervisor with a few details (uses ssh-es
 
 (esxi)**disks.json** : {"disks":[DISK1, ... , DISKn]}
 - **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
+
+## Monitoring
 
 ### /control/esxi/disk/[disk_id]/smart.json
 Returns SMART details of specified hard disk (uses ssh-esxcli)
