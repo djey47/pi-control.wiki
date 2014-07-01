@@ -11,3 +11,17 @@
 ## API reference
 
 Please head to this [page](https://github.com/djey47/pi-control/wiki/API-reference).
+
+## Logging
+
+### Standard output
+
+By default, logs are written to standard output so you can redirect them where you like.
+
+### Big Brother file
+
+To know what's going on, service requests are written to a particular file, which is **./web-services/logs/big_brother.log**.
+
+To view this file: 
+* either display it from command line,
+* or shoot this service URL with a web client : **/big_brother.json**
