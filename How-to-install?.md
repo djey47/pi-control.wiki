@@ -11,6 +11,6 @@
 # Installing
 - Set up Ruby v2.0.0+ onto your client device
 - Clone this repo on a safe location of device
-- Make sure **bundler** gem is installed : gem install bundler
+- Make sure **bundler** gem is installed : _gem install bundler_
 - Issue *bundle install* command from source root directory to fetch all required gems.
 - Done ! Now head to configuration section.
