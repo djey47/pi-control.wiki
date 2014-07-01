@@ -3,14 +3,31 @@
 - Client : your device, which will run pi-control app to provide services. Raspberry Pi or equivalent strongly recommended !
 
 # Requirements
-- Hypervisor should be VMWare ESXi 5.5.  _may work under 5.1 but so far untested_
-- Client must have *ssh* and *wakeonlan* utilities available. _Think apt-get install ..._
-- Target server must be accessible from SSH client on default port (22), without password (public key copied to **~/.ssh/authorized_keys** file).
-- Target server IP must be in **~/.ssh/known_hosts** files on source ! Otherwise esxi/off command will fail. _To do this, use *ssh* to once connect target server manually._
+- Hypervisor should be VMWare ESXi 5.5.  
+
+_may work under 5.1 but so far untested_
+
+- Client must have *ssh* and *wakeonlan* utilities available.
+
+ _Think apt-get install ..._
+
+- Target server must be accessible from SSH client on default port (22), without password.
+
+_Generate a key pair then copy public key to **~/.ssh/authorized_keys** file on hypervisor._
+
+- Target server IP must be in **~/.ssh/known_hosts** files on client! Otherwise esxi/off command will fail. 
+
+_To do this, use *ssh* to once connect target server manually._
 
 # Installing
 - Set up Ruby v2.0.0+ onto your client device
-- Clone this repo on a safe location of device
-- Make sure **bundler** gem is installed : _gem install bundler_
+
+- Clone this repository on a safe location of device
+
+- Make sure **bundler** gem is installed : 
+
+_gem install bundler_
+
 - Issue *bundle install* command from source root directory to fetch all required gems.
-- Done ! Now head to configuration section.
+
+- Done ! Now head to [configuration section](https://github.com/djey47/pi-control/wiki/How-to-configure%3F).
