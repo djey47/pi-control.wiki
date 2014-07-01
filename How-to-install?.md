@@ -26,8 +26,10 @@ _To do this, use *ssh* to once connect target server manually._
 
 - Make sure **bundler** gem is installed : 
 
-_gem install bundler_
+$_gem install bundler_
 
-- Issue *bundle install* command from source root directory to fetch all required gems.
+- Issue following command from source root directory to fetch all required gems.
+
+$_bundle install_ 
 
 - Done ! Now head to [configuration section](https://github.com/djey47/pi-control/wiki/How-to-configure%3F).
