@@ -10,4 +10,4 @@
 
 ## API reference
 
-Please head to this (page).
+Please head to this [page](https://github.com/djey47/pi-control/wiki/API-reference).
