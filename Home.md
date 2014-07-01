@@ -1,7 +1,7 @@
 # pi-control wiki
 
-1. Install : 
+1. [Install](https://github.com/djey47/pi-control/wiki/How-to-install%3F) 
 
-1. Configure : 
+1. [Configure](https://github.com/djey47/pi-control/wiki/How-to-configure%3F)
 
-1. Run : https://github.com/djey47/pi-control/wiki/How-to-use%3F
+1. [Run!](https://github.com/djey47/pi-control/wiki/How-to-use%3F)
