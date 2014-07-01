@@ -9,6 +9,8 @@
 - Target server IP must be in **~/.ssh/known_hosts** files on source ! Otherwise esxi/off command will fail. _To do this, use *ssh* to once connect target server manually._
 
 # Installing
-- Clone this repo on a safe location of your client device
-- Set configuration accordingly and make backup of it : **/pi-control/web-services/conf/pi-control.yaml**
-- Done !
+- Set up Ruby v2.0.0+ onto your client device
+- Clone this repo on a safe location of device
+- Make sure **bundler** gem is installed : gem install bundler
+- Issue *bundle install* command from source root directory to fetch all required gems.
+- Done ! Now head to configuration section.
