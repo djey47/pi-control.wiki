@@ -60,6 +60,15 @@ Returns status (ON/OFF) of specified virtual machine (uses ssh)
 **status.json** : {"status":"STATE"}
 - **STATE** : ON|OFF
 
+### /control/esxi/vm/[vm_id]/on
+Turns on specified virtual machine.
+
+### /control/esxi/vm/[vm_id]/off
+Turns off specified virtual machine (gracefully shuts OS down, needs VmTools).
+
+### /control/esxi/vm/[vm_id]/off!
+Turns off specified virtual machine.
+
 ### /control/esxi/disks.json
 Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli)
 
