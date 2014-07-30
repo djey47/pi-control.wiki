@@ -81,7 +81,7 @@ Returns list of hard disks plugged to hypervisor with a few details (uses ssh-es
 Returns SMART details of specified hard disk (uses ssh-esxcli)
 
 **smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
-- **STATE** : OK|KO
+- **STATE** : ok|warn|ko|n_a
 - **ITEM** : {"id":ID,"worst":"WORST","value":"VALUE","threshold":"THR","label":"LBL","status":"STATE"}
-  - **STATE** : OK|WARN|KO
+  - **STATE** : ok|warn|ko|n_a
  
