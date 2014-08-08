@@ -71,6 +71,7 @@ Turns off specified virtual machine.
 
 ### /control/esxi/disks.json
 Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli). 
+
 _This operation is cached for one hour (3600 seconds)._
 
 (esxi)**disks.json** : {"disks":[DISK1, ... , DISKn]}
