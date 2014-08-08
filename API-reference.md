@@ -70,7 +70,8 @@ Turns off specified virtual machine (gracefully shuts OS down, needs VmTools).
 Turns off specified virtual machine.
 
 ### /control/esxi/disks.json
-Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli)
+Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli). 
+_This operation is cached for one hour (3600 seconds)._
 
 (esxi)**disks.json** : {"disks":[DISK1, ... , DISKn]}
 - **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
