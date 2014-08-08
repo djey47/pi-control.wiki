@@ -74,7 +74,7 @@ Returns list of hard disks plugged to hypervisor with a few details (uses ssh-es
 
 _This operation is cached for one hour (3600 seconds)._
 
-(esxi)**disks.json** : {"disks":[DISK1, ... , DISKn]}
+**disks.json** : {"disks":[DISK1, ... , DISKn]}
 - **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
 
 ## Monitoring
