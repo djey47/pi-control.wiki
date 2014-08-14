@@ -80,7 +80,7 @@ _This operation result is cached for one hour (3600 seconds)._
 ## Monitoring
 
 ### /control/esxi/disk/[disk_id]/smart.json
-Returns SMART details of specified hard disk (uses ssh-esxcli)
+Returns SMART details of specified hard disk (uses ssh-esxcli).
 
 _This operation result is cached for 30 seconds._
 
@@ -88,4 +88,15 @@ _This operation result is cached for 30 seconds._
 - **STATE** : OK|WARN|KO|UNAVAIL
 - **ITEM** : {"id":ID,"worst":"WORST","value":"VALUE","threshold":"THR","label":"LBL","status":"STATE"}
   - **STATE** : OK|WARN|KO|UNAVAIL
- 
+
+### /control/esxi/disks/[disk_ids]/smart.json
+Returns SMART details of specified hard disks (uses ssh-esxcli).
+
+_This operation result is cached for 30 seconds._
+
+**disk_ids** : list of disk ids, separated by commas (e.g 1,2,3)
+
+**smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
+- **STATE** : OK|WARN|KO|UNAVAIL
+- **ITEM** : {"id":ID,"worst":"WORST","value":"VALUE","threshold":"THR","label":"LBL","status":"STATE"}
+  - **STATE** : OK|WARN|KO|UNAVAIL 
