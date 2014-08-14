@@ -72,7 +72,7 @@ Turns off specified virtual machine.
 ### /control/esxi/disks.json
 Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli). 
 
-_This operation is cached for one hour (3600 seconds)._
+_This operation result is cached for one hour (3600 seconds)._
 
 **disks.json** : {"disks":[DISK1, ... , DISKn]}
 - **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
@@ -81,6 +81,8 @@ _This operation is cached for one hour (3600 seconds)._
 
 ### /control/esxi/disk/[disk_id]/smart.json
 Returns SMART details of specified hard disk (uses ssh-esxcli)
+
+_This operation result is cached for 30 seconds._
 
 **smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
 - **STATE** : OK|WARN|KO|UNAVAIL
