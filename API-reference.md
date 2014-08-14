@@ -20,14 +20,14 @@ Just as a proof that server is alive :)
 ### /big_brother.json
 Returns contents of *big_brother.log* file
 
-**big_brother.json** : {"events":["EVT1", ... , "EVTn"]}
+> **big_brother.json** : {"events":["EVT1", ... , "EVTn"]}
 
 ## Control
 
 ### /control/esxi/status.json
 Returns status of hypervisor (uses ping and ssh)
 
-**status.json** : {"status":"STATE"}
+> **status.json** : {"status":"STATE"}
 - **STATE** :  UP|UP, RUNNING|DOWN
 
 ### /control/esxi/on
@@ -46,18 +46,18 @@ See issue #1.
 ### /control/esxi/schedule/status
 Returns current schedule if set, or disabled
 
-**status.json** : {"status":{"on_at":"HH:MM","off_at":"HH:MM"}} OR {"status":"disabled"}
+> **status.json** : {"status":{"on_at":"HH:MM","off_at":"HH:MM"}} OR {"status":"disabled"}
 
 ### /control/esxi/vms.json
 Returns list of hypervisor's virtual machines (uses ssh)
 
-**vms.json** : {"virtualMachines":[VM1, ... , VMn]}
+> **vms.json** : {"virtualMachines":[VM1, ... , VMn]}
 - **VM** : {"id":"ID","name":"NAME","guest_os":"GUEST_OS"}
 
 ### /control/esxi/vm/[vm_id]/status.json 
 Returns status (ON/OFF) of specified virtual machine (uses ssh)
 
-**status.json** : {"status":"STATE"}
+> **status.json** : {"status":"STATE"}
 - **STATE** : ON|OFF
 
 ### /control/esxi/vm/[vm_id]/on
@@ -74,7 +74,7 @@ Returns list of hard disks plugged to hypervisor with a few details (uses ssh-es
 
 _This operation result is cached for one hour (3600 seconds)._
 
-**disks.json** : {"disks":[DISK1, ... , DISKn]}
+> **disks.json** : {"disks":[DISK1, ... , DISKn]}
 - **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
 
 ## Monitoring
@@ -94,7 +94,7 @@ Returns SMART details of specified hard disks (uses ssh-esxcli).
 
 _This operation result is cached for 30 seconds._
 
-< **disk_ids** : list of disk ids, separated by commas (e.g 1,2,3)
+**disk_ids** : list of disk ids, separated by commas (e.g 1,2,3)
 
 > **smart.json** : {"disks_smart":[DISK1, ... , DISKn]}
 - **DISK** : {"disk_id":DISK_ID,"smart":SMART}
