@@ -84,7 +84,7 @@ Returns SMART details of specified hard disk (uses ssh-esxcli).
 
 _This operation result is cached for 30 seconds._
 
-**smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
+> **smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
 - **STATE** : OK|WARN|KO|UNAVAIL
 - **ITEM** : {"id":ID,"worst":"WORST","value":"VALUE","threshold":"THR","label":"LBL","status":"STATE"}
   - **STATE** : OK|WARN|KO|UNAVAIL
@@ -94,9 +94,9 @@ Returns SMART details of specified hard disks (uses ssh-esxcli).
 
 _This operation result is cached for 30 seconds._
 
-**disk_ids** : list of disk ids, separated by commas (e.g 1,2,3)
+< **disk_ids** : list of disk ids, separated by commas (e.g 1,2,3)
 
-**smart.json** : {"smart":{"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}}
-- **STATE** : OK|WARN|KO|UNAVAIL
-- **ITEM** : {"id":ID,"worst":"WORST","value":"VALUE","threshold":"THR","label":"LBL","status":"STATE"}
-  - **STATE** : OK|WARN|KO|UNAVAIL 
+> **smart.json** : {"disks_smart":[DISK1, ... , DISKn]}
+- **DISK** : {"disk_id":DISK_ID,"smart":SMART}
+ - **SMART** : {"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}
+  - See below (single disk case)
