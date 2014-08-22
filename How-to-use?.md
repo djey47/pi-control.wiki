@@ -9,3 +9,9 @@
 # Shooting services
 
 Simply go to service URL with a web browser / web client as wget.
+
+## Examples
+
+### Turn ESXI OFF
+
+_$ get http://localhost:4600/control/esxi/off_
