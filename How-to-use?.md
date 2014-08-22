@@ -8,7 +8,7 @@
 
 # Shooting services
 
-All URLs listed in API section of this wiki. Simply go to service URL with a web browser / web client as wget.
+All URLs listed in [API section](https://github.com/djey47/pi-control/wiki/API-reference) of this wiki. Simply go to service URL with a web browser / web client as wget.
 
 ## Examples
 
