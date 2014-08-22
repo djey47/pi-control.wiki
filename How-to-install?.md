@@ -20,16 +20,27 @@ _Generate a key pair then copy public key to **~/.ssh/authorized_keys** file on 
 _To do this, use *ssh* to once connect target server manually._
 
 # Installing
-- Set up Ruby v2.0.0+ onto your client device
 
-- Clone this repository on a safe location of device
+- Set up Ruby v2.0.0+ onto your client device:
+
+_see http://rvm.io/_
 
 - Make sure **bundler** gem is installed: 
 
-_gem install bundler_
+_$ gem install bundler_
+
+- Set up Git onto your client device:
+
+_see https://help.github.com/articles/set-up-git#platform-linux_
+
+- Clone this repository on a safe location of device:
+
+_$ git clone https://github.com/djey47/pi-control.git_
+
+_$ git clone git@github.com:djey47/pi-control.git_
 
 - Issue following command from **./web-services** source directory to fetch all required gems:
 
-_bundle install_ 
+_$ bundle install_ 
 
 - Done ! Now head to [configuration section](https://github.com/djey47/pi-control/wiki/How-to-configure%3F).
