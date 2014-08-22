@@ -8,7 +8,7 @@
 
 # Shooting services
 
-Simply go to service URL with a web browser / web client as wget.
+All URLs listed in API section of this wiki. Simply go to service URL with a web browser / web client as wget.
 
 ## Examples
 
@@ -16,4 +16,3 @@ Simply go to service URL with a web browser / web client as wget.
 
 _$ wget http://localhost:4600/control/esxi/off_
 
-All URLs listed in API section of this wiki.
