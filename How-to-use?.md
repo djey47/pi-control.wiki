@@ -14,4 +14,6 @@ Simply go to service URL with a web browser / web client as wget.
 
 ### Turn ESXI OFF
 
-_$ get http://localhost:4600/control/esxi/off_
+_$ wget http://localhost:4600/control/esxi/off_
+
+All URLs listed in API section of this wiki.
