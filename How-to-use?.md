@@ -12,7 +12,11 @@ All URLs listed in [API section](https://github.com/djey47/pi-control/wiki/API-r
 
 ## Examples
 
-### Turn ESXI OFF
+### Getting global log:
+
+_$ wget http://localhost:4600/big_brother.json_
+
+### Shutting ESXi down:
 
 _$ wget http://localhost:4600/control/esxi/off_
 
