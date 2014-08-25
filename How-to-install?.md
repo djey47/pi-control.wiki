@@ -5,7 +5,7 @@
 # Requirements
 - Hypervisor should be VMWare ESXi 5.5.  
 
-_may work under 5.1 but so far untested_
+_May work under 5.1 but so far untested_
 
 - Client must have *ssh* and *wakeonlan* utilities available.
 
