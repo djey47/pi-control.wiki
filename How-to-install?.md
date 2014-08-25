@@ -9,15 +9,11 @@ _may work under 5.1 but so far untested_
 
 - Client must have *ssh* and *wakeonlan* utilities available.
 
- _Think apt-get install ..._
+_Think apt-get install ..._
 
 - Target server must be accessible from SSH client on default port (22), without password.
 
-_Generate a key pair then copy public key to **~/.ssh/authorized_keys** file on hypervisor._
-
-- Target server IP must be in **~/.ssh/known_hosts** files on client! Otherwise esxi/off command will fail. 
-
-_To do this, use *ssh* to once connect target server manually._
+_Generate a key pair then append public key to **~/.ssh/authorized_keys** file on hypervisor._
 
 # Installing
 
@@ -25,7 +21,7 @@ _To do this, use *ssh* to once connect target server manually._
 
 _see http://rvm.io/_
 
-- Make sure **bundler** gem is installed: 
+- Make sure **bundler** gem is installed, else: 
 
 _$ gem install bundler_
 
