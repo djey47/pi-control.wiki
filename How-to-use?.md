@@ -4,7 +4,7 @@
 
 - To start web-services : use provided script : **./scripts/start.sh**
 
-- To stop it : kill it !
+- To stop it : terminate it (CTRL+C, or send SIGTERM) !
 
 # Shooting services
 
