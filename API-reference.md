@@ -99,4 +99,4 @@ _This operation result is cached for 30 seconds._
 > **smart.json** : {"disks_smart":[DISK1, ... , DISKn]}
 - **DISK** : {"disk_id":DISK_ID,"smart":SMART}
  - **SMART** : {"i_status":"STATE","items":[ITEM1 , ... , ITEMn]}
-  - See below (single disk case)
+   - See below (single disk case)
