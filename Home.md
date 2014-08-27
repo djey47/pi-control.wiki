@@ -34,6 +34,12 @@ Should be interpreted 'as is' (no worst, no threshold).
 
 ### (4) Read Error Count
 
+WARN : worst <= threshold 
+OK : value >= threshold
+KO : value < threshold
+
+
+
 
 
 
