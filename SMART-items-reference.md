@@ -12,7 +12,7 @@ Should be interpreted 'as is' . So, same as _value_.
 
 ### Status
 * **WARN**: _worst _<= _threshold _
-* **OK **: _value _>= _threshold_
-* **KO **: _value _< _threshold_
+* **OK**: _value _>= _threshold_
+* **KO**: _value _< _threshold_
 
 
