@@ -25,3 +25,15 @@ To know what's going on, service requests are written to a particular file, whic
 To view this file: 
 * either display it from command line,
 * or shoot this service URL with a web client : **/big_brother.json**
+
+## Fiddling with SMART item statuse
+
+### (1) Health Status
+
+Should be interpreted 'as is' (no worst, no threshold).
+
+### (4) Read Error Count
+
+
+
+
