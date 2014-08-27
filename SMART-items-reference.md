@@ -20,5 +20,5 @@ Values not always available.
 ## (4) Read Error Count
 
 ### Status
-See item 3.
+See item 3: Write Error Count.
 
