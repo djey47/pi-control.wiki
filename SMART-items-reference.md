@@ -1,9 +1,12 @@
-Each item comes with up to 3 values: value, worst, threshold.
+Goal of this page is to know more on meaning of each SMART item. Also, here is described how pi-control determines per-item status according to provided information.
+
+Each item comes with up to 3 indicators: value, worst, threshold.
 
 ## (1) Health Status
+No worst, nor threshold indicators are available.
 
 ### Status
-Should be interpreted 'as is' (no worst, no threshold). So, same as value.
+Should be interpreted 'as is' . So, same as value.
 
 ## (4) Read Error Count
 
