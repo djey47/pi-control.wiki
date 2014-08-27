@@ -1,6 +1,7 @@
 ## (1) Health Status
 
-Should be interpreted 'as is' (no worst, no threshold).
+### Status
+Should be interpreted 'as is' (no worst, no threshold). So, same as value.
 
 ## (4) Read Error Count
 
