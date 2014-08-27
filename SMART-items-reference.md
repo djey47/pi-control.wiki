@@ -8,11 +8,17 @@ No _worst_ nor _threshold_ indicators are available.
 ### Status
 Should be interpreted 'as is' . So, same as _value_.
 
-## (4) Read Error Count
+## (3) Write Error Count
+
+Values not always available.
 
 ### Status
 * **WARN**: _worst_ <= _threshold_
 * **OK**: _value_ >= _threshold_
 * **KO**: _value_ < _threshold_
 
+## (4) Read Error Count
+
+### Status
+See item 3.
 
