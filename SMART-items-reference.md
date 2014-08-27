@@ -13,8 +13,8 @@ Should be interpreted 'as is' . So, same as _value_.
 Values not always available.
 
 ### Status
-* **WARN**: _worst_ <= _threshold_
-* **OK**: _value_ >= _threshold_
+* **WARN**: _worst_ <= _threshold_ OR _value_ = _threshold_
+* **OK**: _value_ > _threshold_
 * **KO**: _value_ < _threshold_
 
 ## (4) Read Error Count
