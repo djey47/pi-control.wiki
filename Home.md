@@ -28,4 +28,4 @@ To view this file:
 
 ## Fiddling with SMART item status
 
-Provided values need to be interpreted to produce a per-item status. See this page.
+Provided values need to be interpreted to produce a per-item status. See this [page](https://github.com/djey47/pi-control/wiki/SMART-items-reference).
