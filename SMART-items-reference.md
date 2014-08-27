@@ -1,3 +1,5 @@
+Each item comes with up to 3 values: value, worst, threshold.
+
 ## (1) Health Status
 
 ### Status
