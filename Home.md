@@ -26,20 +26,6 @@ To view this file:
 * either display it from command line,
 * or shoot this service URL with a web client : **/big_brother.json**
 
-## Fiddling with SMART item statuse
+## Fiddling with SMART item status
 
-### (1) Health Status
-
-Should be interpreted 'as is' (no worst, no threshold).
-
-### (4) Read Error Count
-
-WARN : worst <= threshold 
-OK : value >= threshold
-KO : value < threshold
-
-
-
-
-
-
+Provided values need to be interpreted to produce a per-item status. See this page.
