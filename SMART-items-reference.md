@@ -1,8 +1,8 @@
-# (1) Health Status
+## (1) Health Status
 
 Should be interpreted 'as is' (no worst, no threshold).
 
-# (4) Read Error Count
+## (4) Read Error Count
 
 WARN : worst <= threshold 
 OK : value >= threshold
