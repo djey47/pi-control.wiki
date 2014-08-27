@@ -1,18 +1,18 @@
 Goal of this page is to know more on meaning of each SMART item. Also, here is described how pi-control determines per-item status according to provided information.
 
-Each item comes with up to 3 indicators: value, worst, threshold.
+Each item comes with up to 3 indicators: _value_, _worst_, _threshold_.
 
 ## (1) Health Status
-No worst, nor threshold indicators are available.
+No _worst_ nor _threshold _indicators are available.
 
 ### Status
-Should be interpreted 'as is' . So, same as value.
+Should be interpreted 'as is' . So, same as _value_.
 
 ## (4) Read Error Count
 
 ### Status
-* WARN: worst <= threshold 
-* OK : value >= threshold
-* KO : value < threshold
+* **WARN**: _worst _<= _threshold _
+* **OK **: _value _>= _threshold_
+* **KO **: _value _< _threshold_
 
 
