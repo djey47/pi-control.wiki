@@ -11,8 +11,8 @@ Should be interpreted 'as is' . So, same as _value_.
 ## (4) Read Error Count
 
 ### Status
-* **WARN**: _worst _<= _threshold _
-* **OK**: _value _>= _threshold_
-* **KO**: _value _< _threshold_
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ >= _threshold_
+* **KO**: _value_ < _threshold_
 
 
