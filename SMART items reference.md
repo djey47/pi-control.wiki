@@ -17,7 +17,6 @@ Seems that it's only provided with SSDs. See http://www.thomas-krenn.com/en/wiki
 * **KO**: _value_ = 1
 
 ## (3) Write Error Count
-
 Values not always available.
 
 ### Status
@@ -36,3 +35,12 @@ _worst_ is always equal to _value_. _threshold_ is always 0.
 ### Status
 * **OK**: _value_ > _threshold_
 * **KO**: _value_ = _threshold_
+
+A more accurate status would be returned if item unit remains the same between manufacturers.
+
+## (6) Power Cycle count
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
