@@ -9,10 +9,12 @@ No _worst_ nor _threshold_ indicators are available.
 Should be interpreted 'as is' . So, same as _value_.
 
 ## (2) Media Wearout Indicator
-Can't be tested as all indicators are N/A.
+Seems that it's only provided with SSDs. See http://www.thomas-krenn.com/en/wiki/SMART_attributes_of_Intel_SSDs
 
-### Status
-Always returns **UNAVAIL**
+### Status (experimental!)
+* **WARN**: _value_ <= 10
+* **OK**: _value_ > 10
+* **KO**: _value_ = 1
 
 ## (3) Write Error Count
 
