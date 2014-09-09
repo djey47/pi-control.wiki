@@ -12,7 +12,7 @@ Should be interpreted 'as is' . So, same as _value_.
 Seems that it's only provided with SSDs. See http://www.thomas-krenn.com/en/wiki/SMART_attributes_of_Intel_SSDs
 
 ### Status (experimental!)
-* **WARN**: _value_ <= 10
+* **WARN**: 1 <_value_ <= 10
 * **OK**: _value_ > 10
 * **KO**: _value_ = 1
 
