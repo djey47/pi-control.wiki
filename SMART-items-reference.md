@@ -30,3 +30,9 @@ Values not always available.
 ### Status
 See item 3: Write Error Count.
 
+## (5) Power-on hours
+_worst_ is always equal to _value_. _threshold_ is always 0.
+
+### Status
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ = _threshold_
