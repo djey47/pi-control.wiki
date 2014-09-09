@@ -29,7 +29,7 @@ Values not always available.
 ### Status
 See item 3: Write Error Count.
 
-## (5) Power-on hours
+## (5) Power-on Hours
 _worst_ is always equal to _value_. _threshold_ is always 0.
 
 ### Status
@@ -38,7 +38,14 @@ _worst_ is always equal to _value_. _threshold_ is always 0.
 
 A more accurate status would be returned if item unit remains the same between manufacturers.
 
-## (6) Power Cycle count
+## (6) Power Cycle Count
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
+
+## (7) Reallocated Sector Count
 
 ### Status
 * **WARN**: _worst_ <= _threshold_
