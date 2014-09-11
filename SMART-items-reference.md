@@ -58,3 +58,11 @@ A more accurate status would be returned if item unit remains the same between m
 * **WARN**: _worst_ <= _threshold_
 * **OK**: _value_ > _threshold_
 * **KO**: _value_ < _threshold_
+
+## (9) Drive Temperature
+_threshold_ seems to be always equal to 0...
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
