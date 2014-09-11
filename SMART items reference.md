@@ -51,3 +51,10 @@ A more accurate status would be returned if item unit remains the same between m
 * **WARN**: _worst_ <= _threshold_
 * **OK**: _value_ > _threshold_
 * **KO**: _value_ < _threshold_
+
+## (8) Raw Read Error Rate
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
