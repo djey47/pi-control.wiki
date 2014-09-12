@@ -73,3 +73,11 @@ _threshold_ seems to be always equal to 0...
 * **WARN**: _worst_ <= _threshold_
 * **OK**: _value_ > _threshold_
 * **KO**: _value_ < _threshold_
+
+## (11) Write Sectors TOT Count
+_threshold_ seems to be always equal to 0...
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
