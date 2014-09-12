@@ -13,8 +13,9 @@
 Server port is configurable, defaulted to **4600**.
 
 ## Warning about esxcli related commands !
-All services involving calls to esxcli app via SSH currently cause issues when launching too many requests to esxcli. There's no system to handle it at hypervisor's side. So please use them wisely.
-More info about this issue: https://github.com/djey47/pi-control/issues/14
+All services involving calls to esxcli app via SSH currently cause issues when launching too many requests to esxcli. 
+There's no system to handle simultaneous esxcli commands at hypervisor's side, so please use these services wisely.
+More info about the issue: https://github.com/djey47/pi-control/issues/14
 
 ## Basic
 
