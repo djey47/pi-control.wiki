@@ -2,6 +2,8 @@ Goal of this page is to know more on meaning of each SMART item. Also, here is d
 
 Each item comes with up to 3 indicators: _value_, _worst_, _threshold_.
 
+An information source : http://en.wikipedia.org/wiki/S.M.A.R.T.
+
 ## (1) Health Status
 No _worst_ nor _threshold_ indicators are available.
 
