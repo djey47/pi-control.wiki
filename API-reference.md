@@ -10,7 +10,11 @@
 - **503** : KO, could not reach ESXI host properly.
 
 # Service URLs:
-Server port is not configurable atm. Set to **4600**.
+Server port is configurable, defaulted to **4600**.
+
+## Warning about esxcli related commands !
+All services involving calls to esxcli app via SSH currently cause issues when launching too many requests to esxcli. There's no system to handle it at hypervisor's side. So please use them wisely.
+More info about this issue: https://github.com/djey47/pi-control/issues/14
 
 ## Basic
 
@@ -49,13 +53,13 @@ Returns current schedule if set, or disabled
 > **status.json** : {"status":{"on_at":"HH:MM","off_at":"HH:MM"}} OR {"status":"disabled"}
 
 ### /control/esxi/vms.json
-Returns list of hypervisor's virtual machines (uses ssh)
+Returns list of hypervisor's virtual machines (uses esxcli via ssh)
 
 > **vms.json** : {"virtualMachines":[VM1, ... , VMn]}
 - **VM** : {"id":"ID","name":"NAME","guest_os":"GUEST_OS"}
 
 ### /control/esxi/vm/[vm_id]/status.json 
-Returns status (ON/OFF) of specified virtual machine (uses ssh)
+Returns status (ON/OFF) of specified virtual machine (uses esxcli via ssh)
 
 > **status.json** : {"status":"STATE"}
 - **STATE** : ON|OFF
@@ -70,7 +74,7 @@ Turns off specified virtual machine (gracefully shuts OS down, needs VmTools).
 Turns off specified virtual machine.
 
 ### /control/esxi/disks.json
-Returns list of hard disks plugged to hypervisor with a few details (uses ssh-esxcli). 
+Returns list of hard disks plugged to hypervisor with a few details (esxcli via ssh). 
 
 _This operation result is cached for one hour (3600 seconds)._
 
@@ -80,7 +84,7 @@ _This operation result is cached for one hour (3600 seconds)._
 ## Monitoring
 
 ### /control/esxi/disk/[disk_id]/smart.json
-Returns SMART details of specified hard disk (uses ssh-esxcli).
+Returns SMART details of specified hard disk (uses esxcli via ssh).
 
 _This operation result is cached for 30 seconds._
 
@@ -90,7 +94,7 @@ _This operation result is cached for 30 seconds._
   - **STATE** : OK|WARN|KO|UNAVAIL
 
 ### /control/esxi/disks/[disk_ids]/smart.json
-Returns SMART details of specified hard disks (uses ssh-esxcli).
+Returns SMART details of specified hard disks (uses esxcli via ssh).
 
 _This operation result is cached for 30 seconds._
 
