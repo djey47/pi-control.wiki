@@ -91,3 +91,10 @@ Values not always available.
 * **WARN**: _worst_ <= _threshold_
 * **OK**: _value_ > _threshold_
 * **KO**: _value_ < _threshold_
+
+## (13) Initial Bad Block Count
+
+### Status
+* **WARN**: _worst_ <= _threshold_
+* **OK**: _value_ > _threshold_
+* **KO**: _value_ < _threshold_
