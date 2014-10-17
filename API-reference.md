@@ -80,7 +80,7 @@ Returns list of hard disks plugged to hypervisor with a few details (esxcli via 
 _This operation result is cached for one hour (3600 seconds)._
 
 > **disks.json** : {"disks":[DISK1, ... , DISKn]}
-- **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"","port":"PORT"}
+- **DISK** : {"id":ID,"tech_id":"TECH_ID","model":"MODEL","revision":"REVISION","size_gigabytes":SIZE,"device":"DEVICE","serial_no":"SERIAL"}
 
 ## Monitoring
 
