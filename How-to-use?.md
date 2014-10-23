@@ -2,7 +2,8 @@
 
 - To execute tests : use provided script: **./scripts/test.sh**
 
-- To start web-services : use provided script : **./scripts/start.sh**. Note: a self check can be processed by adding _--check_ switch.
+- To start web-services : use provided script : **./scripts/start.sh**.
+  *  Note: a self check can be processed by adding _--check_ switch.
 
 - To stop it : terminate it (CTRL+C, or send SIGTERM) !
 
