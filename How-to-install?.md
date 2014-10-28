@@ -23,7 +23,7 @@ _see http://rvm.io/_
 
 - Make sure **bundler** gem is installed, else: 
 
-_$ gem install bundler_
+  _$ gem install bundler_
 
 - Set up Git onto your client device:
 
