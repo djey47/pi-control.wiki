@@ -31,14 +31,14 @@ _see https://help.github.com/articles/set-up-git#platform-linux_
 
 - Clone this repository on a safe location of device:
 
-_$ git clone https://github.com/djey47/pi-control.git_
+  _$ git clone https://github.com/djey47/pi-control.git_
 
 or
 
-_$ git clone git@github.com:djey47/pi-control.git_
+  _$ git clone git@github.com:djey47/pi-control.git_
 
 - Issue following command from **./web-services** source directory to fetch all required gems:
 
-_$ bundle install_ 
+  _$ bundle install_ 
 
 - Done ! Now head to [configuration section](https://github.com/djey47/pi-control/wiki/How-to-configure%3F).
