@@ -25,6 +25,12 @@ _see http://rvm.io/_
 
   _$ gem install bundler_
 
+## From release
+
+Download and unpack archive in **release** directory.
+
+## From sources (for developers
+
 - Set up Git onto your client device:
 
 _see https://help.github.com/articles/set-up-git#platform-linux_
