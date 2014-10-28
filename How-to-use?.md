@@ -3,7 +3,9 @@
 - To execute tests : use provided script: **./scripts/test.sh**
 
 - To start web-services : use provided script : **./scripts/start.sh**.
-  *  Note: a self check can be processed by adding _--check_ switch to command line.
+  *  An install self-check can be processed by adding _--check_ switch to command line.
+  *  And in all cases, a configuration self-check will be processed before server starts.
+So, please have a look closefully at standard output for errors.
 
 - To stop it : terminate it (CTRL+C, or send SIGTERM) !
 
