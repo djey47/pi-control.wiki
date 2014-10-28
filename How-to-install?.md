@@ -27,9 +27,11 @@ _see http://rvm.io/_
 
 ## From release
 
-Download and unpack archive in **release** directory.
+- Download archive (Raw button click) from **release** directory
 
-## From sources (for developers
+- Extract contents from archive to directory of your choice.
+
+## From sources (for developers)
 
 - Set up Git onto your client device:
 
@@ -42,6 +44,8 @@ _see https://help.github.com/articles/set-up-git#platform-linux_
 or
 
   _$ git clone git@github.com:djey47/pi-control.git_
+
+## Then, in any case:
 
 - Issue following command from **./web-services** source directory to fetch all required gems:
 
