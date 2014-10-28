@@ -41,9 +41,7 @@ _see https://help.github.com/articles/set-up-git#platform-linux_
 
   _$ git clone https://github.com/djey47/pi-control.git_
 
-or
-
-  _$ git clone git@github.com:djey47/pi-control.git_
+or _$ git clone git@github.com:djey47/pi-control.git_
 
 ## Then, in any case:
 
