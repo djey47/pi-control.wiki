@@ -11,3 +11,5 @@ Please watch and update **./web-services/conf/pi-control.yml** accordingly:
 - Define *esxi/hostname* and *esxi/user* params for app to access ESXi hypervisor via SSH.
 
 - Also requires MAC address of hypervisor (*esxi/mac-address*) and LAN broadcast address (*lan/broadcast-address*).
+
+Done ? Now let's [run](https://github.com/djey47/pi-control/wiki/How-to-use%3F) it!
