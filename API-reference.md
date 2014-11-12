@@ -45,8 +45,7 @@ Turns off hypervisor (uses ssh to connect, then poweroff)
 Turns hypervisor on at on_time (00:00 -> 23:59), off at off_time (uses crontab)
 
 ### /control/esxi/schedule/disable
-Erases scheduled on/off events - *bugged : does not work for now*
-See issue #1.
+Erases scheduled on/off events.
 
 ### /control/esxi/schedule/status
 Returns current schedule if set, or disabled
