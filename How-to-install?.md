@@ -13,7 +13,7 @@ _Think apt-get install ..._
 
 - Target server must be accessible from SSH client on default port (22), without password.
 
-_Generate a key pair then append public key to **~/.ssh/authorized_keys** file on hypervisor._
+_Generate a key pair then append public key to **~/etc/ssh/authorized_keys** file on hypervisor._
 
 # Installing
 
