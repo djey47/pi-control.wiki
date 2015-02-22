@@ -15,7 +15,7 @@ _Think apt-get install ..._
 
 _Generate a key pair then append public key to **~/etc/ssh/authorized_keys** file on hypervisor._
 
-Don't forget to connect to hypervisor via SSH at least once.
+Don't forget to connect to hypervisor at least once via SSH.
 
 # Installing
 
