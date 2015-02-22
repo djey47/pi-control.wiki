@@ -15,6 +15,8 @@ _Think apt-get install ..._
 
 _Generate a key pair then append public key to **~/etc/ssh/authorized_keys** file on hypervisor._
 
+Don't forget to connect to hypervisor via SSH at least once.
+
 # Installing
 
 - Set up Ruby v2.0.0+ onto your client device:
