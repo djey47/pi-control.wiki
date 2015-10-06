@@ -47,7 +47,7 @@ Turns hypervisor on at on_time (00:00 -> 23:59), off at off_time (uses crontab)
 ### /control/esxi/schedule/disable
 Erases scheduled on/off events.
 
-### /control/esxi/schedule/status
+### /control/esxi/schedule/status.json
 Returns current schedule if set, or disabled
 
 > **status.json** : {"status":{"on_at":"HH:MM","off_at":"HH:MM"}} OR {"status":"disabled"}
