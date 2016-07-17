@@ -25,7 +25,7 @@ Get the image:
 
 To create and start a container from the image, you should try with:
     
-    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/pi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-raspbian:0.1
+    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-raspbian:0.1
     
 Things you should customize :
 
@@ -34,6 +34,7 @@ Things you should customize :
 - ESXi's user name: _ESXI_USER='[name]'_
 - ESXi's MAC address: _ESXI_MAC_ADDR='[mac]'_
 - Network Broadcast address: _LAN_BROADCAST_ADDR='[ip]'_
+- Host location to SSH keys: _-v [path]:/root/.ssh_
 
 This way does not require any additional configuration (yay!)
 
