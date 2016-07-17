@@ -34,7 +34,7 @@ Things you should customize :
 - ESXi's user name: _ESXI_USER='[name]'_
 - ESXi's MAC address: _ESXI_MAC_ADDR='[mac]'_
 - Network Broadcast address: _LAN_BROADCAST_ADDR='[ip]'_
-- Host location to SSH keys: _-v [path]:/root/.ssh_
+- Host location to SSH keys (via Docker volume): _-v [path]:/root/.ssh_
 
 This way does not require any additional configuration (yay!)
 
