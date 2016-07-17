@@ -1,3 +1,5 @@
+_When running pi-control in a Docker container, configuration should be changed before launching run command only._
+
 Please watch and update **./web-services/conf/pi-control.yml** accordingly:
 
 - Set *app/is-production* flag to false when developing, true when running on a server, as:
