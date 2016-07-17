@@ -1,3 +1,5 @@
+_Steps below do not apply to pi-control running in a Docker container._
+
 **Important : set current directory to app root else it won't be able to read config file**
 
 - To execute tests : use provided script: **./scripts/test.sh**
