@@ -17,17 +17,30 @@ Don't forget to connect to hypervisor at least once via SSH.
 
 ## From docker image (new!)
 
+### a. For raspberry PI
 On DockerHub: https://hub.docker.com/r/djey/pi-control-raspbian/
 
 Get the image:
 
-    docker pull djey/pi-control-raspbian
+    docker pull djey/pi-control-raspbian:0.1
 
 To create and start a container from the image, you should try with:
     
     docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-raspbian:0.1
     
-Things you should customize :
+### b. For x64 Linux
+
+On DockerHub: https://hub.docker.com/r/djey/pi-control-linux-x64/
+
+Get the image:
+
+    docker pull djey/pi-control-linux-x64:0.1
+
+To create and start a container from the image, you should try with:
+    
+    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-linux-x64:0.1
+
+### Things you should customize
 
 - Host port to access the services: _-p [host port]:80_
 - ESXi's address: _ESXI_HOST='[ip]'_
