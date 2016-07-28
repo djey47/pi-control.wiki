@@ -51,7 +51,12 @@ To create and start a container from the image, you should try with:
 
 This way does not require any additional configuration (yay!)
 
-## The old way
+### XPenology users with SynoDocker
+
+- Limitations in DSM 5.2 prevent from starting container correctly from GUI; use root shell instead
+- Host location to ssh keys is **/root/.ssh**
+
+## The 'old' way
 
 ### From release package
 
