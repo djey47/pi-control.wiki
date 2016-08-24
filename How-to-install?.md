@@ -22,7 +22,7 @@ On DockerHub: https://hub.docker.com/r/djey/pi-control-raspbian/
 
 To create and start a container from the image, you should try with:
     
-    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-raspbian:0.2
+    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --net=host --name pi-control djey/pi-control-raspbian:0.2
     
 ### b. For x64 Linux
 
@@ -30,7 +30,7 @@ On DockerHub: https://hub.docker.com/r/djey/pi-control-linux-x64/
 
 To create and start a container from the image, you should try with:
     
-    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --name pi-control djey/pi-control-linux-x64:0.1
+    docker run -d -p 4600:4600 -e ESXI_HOST='192.168.1.10' -e ESXI_USER='root' -e ESXI_MAC_ADDR='AB:CD:EF:FE:DC:BA' -e LAN_BROADCAST_ADDR='192.168.1.254' -v /home/rpi/.ssh:/root/.ssh --restart=always --net=host --name pi-control djey/pi-control-linux-x64:0.1
 
 ### Things you should customize
 
@@ -47,6 +47,9 @@ This way does not require any additional configuration (yay!)
 
 - Limitations in DSM 5.2 prevent from starting container correctly from GUI; use root shell instead
 - Host location to ssh keys is **/root/.ssh**
+
+### Remarks about using host networking
+Run command now uses host networking to perform wakeonlan calls correctly; default docker0 interface (bridge) does not allow that.
 
 ## The 'old' way
 
